@@ -1,0 +1,239 @@
+{
+  "heading": "Conterclaims",
+  "topics": [
+    {
+      "heading": "Conterclaims",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "<b>Claim:</b> \"Zoos are cruel and should be banned.\"<br><b>Which is a counterclaim?</b>",
+    "options": [
+      "Zoos can protect endangered animals and provide safe environments.",
+      "Many animals in zoos live in small cages.",
+      "Some people believe animals belong in the wild."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "<b>Claim:</b> \"Online classes are less effective than classroom learning.\"<br><b>Which counterclaim is correct?</b>",
+    "options": [
+      "Online classes can make students feel lonely.",
+      "Online classes allow students to learn from anywhere.",
+      "Many students miss talking to friends in person."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "<b>Claim:</b> \"All students should study art.\"<br><b>Which is a counterclaim?</b>",
+    "options": [
+      "Some students are more interested in science and maths than art.",
+      "Art helps students become more creative.",
+      "Many schools have art classes every week."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "<b>Claim:</b> \"Cafeteria food in schools is always unhealthy.\"<br><b>Which is a counterclaim?</b>",
+    "options": [
+      "Students often buy snacks instead of meals.",
+      "Cafeteria food sometimes tastes bland.",
+      "Many schools serve fruits, vegetables, and balanced meals."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "<b>Claim:</b> \"Technology is destroying real communication.\"<br><b>Which is a counterclaim?</b>",
+    "options": [
+      "Technology allows people to connect instantly across the world.",
+      "People sometimes spend too much time on phones.",
+      "Many families eat dinner without talking because of devices."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "<b>Claim:</b> \"Pets should not be kept at home.\"<br><b>Which is a counterclaim?</b>",
+    "options": [
+      "Pets can make a lot of mess in the house.",
+      "Pets give people companionship and reduce loneliness.",
+      "Taking care of pets can be expensive."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "<b>Claim:</b> \"Children should not be given pocket money.\"<br><b>Which is a counterclaim?</b>",
+    "options": [
+      "Pocket money teaches children how to manage money responsibly.",
+      "Some children waste their pocket money.",
+      "Many parents argue about how much to give."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "<b>Claim:</b> \"School days should be shorter.\"<br><b>Which counterclaim fits best?</b>",
+    "options": [
+      "Many students want more free time in the evenings.",
+      "Students often feel tired after a full school day.",
+      "Longer school days give students more time to learn."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "<b>Claim:</b> \"Reading books is boring for students.\"<br><b>Which is a counterclaim?</b>",
+    "options": [
+      "Reading improves imagination and vocabulary.",
+      "Many students prefer to watch TV instead of reading.",
+      "Some books are very long."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "<b>Claim:</b> \"School trips are a waste of time.\"<br><b>Which is a counterclaim?</b>",
+    "options": [
+      "School trips allow students to learn outside the classroom.",
+      "Trips can be expensive for schools.",
+      "Students sometimes get tired after trips."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "<b>A counterclaim always proves your claim is wrong.</b>",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "<b>“Some people believe mobile phones are distracting in schools” is an example of a counterclaim for the claim “Mobile phones are a useful resource in school.”</b>",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "<b>A strong refutation uses evidence and reasoning to prove that the counterclaim is less convincing.</b>",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "<b>A counterclaim should always agree with the main claim.</b>",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "<b>Counterclaim:</b> \"School sports take away time from academic subjects.\"<br><b>What is the claim?</b>",
+    "options": [
+      "School sports help students stay healthy and build teamwork.",
+      "School sports should be cancelled.",
+      "School sports are too competitive."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "<b>Counterclaim:</b> \"Reading books is boring compared to watching movies.\"<br><b>What is the claim?</b>",
+    "options": [
+      "Reading books should be optional.",
+      "Reading books takes too long.",
+      "Reading books helps improve imagination and vocabulary."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "<b>Counterclaim:</b> \"Keeping pets at home is expensive and time-consuming.\"<br><b>What is the claim?</b>",
+    "options": [
+      "Pets should not be allowed indoors.",
+      "Pets provide love and companionship.",
+      "Pets often create a mess in the house."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "<b>Counterclaim:</b> \"Fast food is unhealthy and leads to obesity.\"<br><b>What is the claim?</b>",
+    "options": [
+      "Fast food is cheap and convenient for busy families.",
+      "Fast food restaurants should be closed.",
+      "Fast food makes people lazy."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "<b>Counterclaim:</b> \"Watching too much TV reduces study time.\"<br><b>What is the claim?</b>",
+    "options": [
+      "Watching TV should be banned.",
+      "Watching TV is a complete waste of time.",
+      "Watching TV can be educational and informative."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "<b>Counterclaim:</b> \"School trips are too costly for families.\"<br><b>What is the claim?</b>",
+    "options": [
+      "School trips give students valuable real-world learning.",
+      "School trips should be banned forever.",
+      "School trips take away from classroom learning."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "<b>What does the word \"critics\" mean?</b>",
+    "options": [
+      "People who always praise everything",
+      "People who share opinions and point out problems",
+      "People who never read or write"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "<b>Which sentence shows the correct use of \"outweigh\"?</b>",
+    "options": [
+      "The fun of playing outweighs the rules of the game.",
+      "The benefits of studying outweigh the difficulties.",
+      "The books outweigh the table in the classroom."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "<b>What does the idiom \"burning the midnight oil\" mean?</b>",
+    "options": [
+      "Sleeping early after studying",
+      "Lighting a candle for decoration",
+      "Working late into the night to finish something"
+    ],
+    "answer": 2
+  }
+]
+
+
+
+    }
+  ]
+}
